@@ -1,0 +1,797 @@
+@media screen and (min-width:992px) {}
+
+@media screen and (min-width:1700px) {
+    .container {
+        max-width: 1660px;
+    }
+
+}
+
+@media screen and (max-width:1800px) {
+    .navbar .navbar-nav .nav-item {
+        margin-right: 20px;
+    }
+
+    .main_head_black {
+        font-size: 48px;
+        line-height: 58px;
+    }
+
+    .section_mt,
+    .mt-100 {
+        margin-top: 80px;
+    }
+
+    .title_48 {
+        font-size: 42px;
+        line-height: 60px;
+    }
+
+    .section_pb {
+        padding-bottom: 80px;
+    }
+
+    .section_pt {
+        padding-top: 60px;
+    }
+
+    .blogs_card {
+        margin-bottom: 40px;
+    }
+
+    .bolg_details hr {
+        margin-top: 60px;
+        margin-bottom: 40px;
+    }
+
+    .bolg_details .blogs-details_baner {
+        margin-top: 50px;
+    }
+    
+                .products-sider .swiper-button-prev {
+        left: -1% !important;
+    }
+    
+       .products-sider .swiper-button-next {
+        right: -1% !important;
+    }
+
+
+}
+
+@media screen and (max-width:1601px) {
+    .container {
+        max-width: 1440px;
+    }
+
+    .main_head_black {
+        font-size: 42px;
+        line-height: 52px;
+    }
+
+    .milestone_head {
+        font-size: 100px;
+        line-height: 110px;
+    }
+
+    .title_48 {
+        font-size: 36px;
+        line-height: 54px;
+    }
+    
+    .main_head 
+    {
+        font-size: 42px;
+        line-height: 58px;
+    }
+    
+            .products-sider .swiper-button-next{
+    
+    right:-5%!important;
+    
+}
+.products-sider .swiper-button-prev{
+         left: -5% !important;
+    }
+
+}
+
+@media screen and (max-width:1500px) {
+    .container {
+        max-width: 1440px;
+    }
+}
+
+@media screen and (max-width:1441px) {
+    .container {
+        max-width: 1250px;
+    }
+
+    .navbar-brand img {
+        width: 170px;
+    }
+
+    .navbar .navbar-nav .nav-item {
+        margin-right: 4px;
+    }
+
+    .main_head {
+        font-size: 36px;
+        line-height: 42px;
+    }
+
+    .title_48 {
+        font-size: 38px;
+        line-height: 48px;
+    }
+
+    .section_mt,
+    .mt-100 {
+        margin-top: 70px;
+    }
+
+    .main_head_black {
+        font-size: 38px;
+        line-height: 42px;
+    }
+
+    .section_pt {
+        padding-top: 50px;
+    }
+
+    .home_pro_all .comman_btn {
+        height: 90px;
+        width: 90px;
+    }
+
+    .title_24 {
+        font-size: 22px;
+        line-height: 28px;
+    }
+
+    .biotech_card .title_24 {
+        margin-bottom: 15px;
+    }
+
+    .section_pb {
+        padding-bottom: 50px;
+    }
+
+    .farming_form_bg {
+        padding: 50px 70px;
+    }
+
+    .farming_form_bg_logo{
+        width: 150px;
+      margin-top: 10px;
+
+    }
+
+    .farming_form .form-control {
+        /*margin-bottom: 20px;*/
+    }
+
+    .bolg_details .blogs-details_baners .main_head {
+        margin-bottom: 15px;
+    }
+
+    .ceo_wrapper {
+        gap: 60px;
+    }
+
+    .ceo_wrapper .ceo_box {
+        width: 30%;
+    }
+
+    .sustainability_wrapper ul {
+        color: var(--white);
+        font-size: 20px;
+        line-height: 34px;
+    }
+
+    .milestone li.current span,
+    .milestone li.active span {
+        font-size: 28px;
+        line-height: 40px;
+    }
+
+    .jour_img_text {
+        left: 50%;
+    }
+
+    .milestone_head {
+        font-size: 82px;
+        line-height: 90px;
+    }
+
+    .contact_title {
+        font-size: 80px;
+        line-height: 90px;
+    }
+
+    .contact_card {
+        gap: 20px;
+    }
+
+    .key_benefits_card {
+        padding: 30px 20px;
+    }
+
+    .key_benefits .title_48 {
+        margin-bottom: 30px;
+    }
+
+    .key_benefits {
+        padding-bottom: 70px;
+    }
+    
+    .advantage_item img
+    {
+        width:140px;
+    }
+
+    .biotech_card img {
+        /*width: 80px;*/
+    }
+    
+    .banner-slider img
+{
+    width:60%;
+}
+    .banner-slider
+    {
+        padding-bottom:30px;
+    }
+
+.ft_log
+{
+   margin: 24px 0; 
+   width:200px;
+}
+
+/*.phil_boxes */
+/*{*/
+/*    gap:30px*/
+/*}*/
+
+.phil_box .phil_name {
+margin-top: 20px;
+}
+
+.contenc_map
+{
+   height:600px;
+}
+
+ .loader-box svg {
+            width: 100px;
+          
+        }
+        
+            .products-sider .swiper-button-prev {
+        left: -7% !important;
+    }
+    
+       .products-sider .swiper-button-next {
+        right: -7% !important;
+    }
+        
+
+}
+
+@media screen and (max-width:1367px) {
+.navbar .navbar-nav .nav-item .nav-link {
+
+  line-height: inherit;
+}
+    body {
+        font-size: 14px;
+        line-height: 23px;
+    }
+    
+    .search-box
+    {
+        top:58px !important;
+    }
+
+    .container,
+    .container-md {
+        max-width: 1200px;
+    }
+
+    .navbar-brand img {
+        width: 140px;
+    }
+
+    .navbar .navbar-nav .nav-item {
+        margin-right: 10px;
+    }
+
+    /*.main_head {*/
+    /*    font-size: 42px;*/
+    /*    line-height: 52px;*/
+    /*}*/
+
+    .hero_banner_bg {
+        padding-top: 40px;
+    }
+
+    .title_48 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    .section_mt,
+    .mt-100 {
+        margin-top: 60px;
+    }
+
+    .advantage_item p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .main_head_black {
+        font-size: 32px;
+        line-height: 32px;
+    }
+
+    .home_pro_all .comman_btn {
+        height: 70px;
+        width: 70px;
+    }
+
+    .product_pill {
+        padding: 11px 16px;
+    }
+
+    .section_pt {
+        padding-top: 40px;
+    }
+
+    .section_pb {
+        padding-bottom: 40px;
+    }
+
+    .biotech_card .title_24 {
+        margin-bottom: 10px;
+    }
+
+    .sustainability_wrapper {
+        left: 4%;
+    }
+
+    .blog_card {
+        display: grid;
+        gap: 20px;
+    }
+
+    .farming_form_bg {
+        padding: 40px 50px;
+    }
+
+    .farming_form .form-control {
+        /*margin-bottom: 30px;*/
+    }
+
+    .ft_logo {
+        width: 200px;
+    }
+
+    .title_24 {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    footer a {
+        color: var(--wb-black);
+        font-size: 14px;
+    }
+
+    .footer {
+        padding: 50px 0px;
+    }
+
+    .ceo_wrapper {
+        gap: 40px;
+        margin-top: 40px;
+    }
+
+    .ceo_box img {
+        margin-bottom: 25px;
+    }
+
+    .counter {
+        font-size: 24px;
+        width: 140px;
+        height: 140px;
+    }
+
+    .sustainability_wrapper ul {
+        font-size: 18px;
+        line-height: 32px;
+    }
+
+    /*.phil_boxes {*/
+    /*    gap: 40px;*/
+    /*}*/
+
+    .milestone_head {
+        font-size: 80px;
+        line-height: 87px;
+    }
+
+    .jour_img_text {
+        left: 50%;
+    }
+
+    .contact_card {
+        gap: 20px;
+        padding: 30px;
+    }
+
+    .contact_title {
+        font-size: 82px;
+        line-height: 90px;
+    }
+
+    .title_36 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .bolg_details hr {
+        margin-top: 50px;
+        margin-bottom: 30px;
+        background: #999;
+    }
+
+    .bolg_details .blogs-details_baner {
+        margin-top: 30px;
+    }
+
+    .mt-60 {
+        margin-top: 40px;
+    }
+
+    .career_head .comman_btn {
+        margin: 24px 0;
+    }
+    
+    .products-sider .swiper-button-next{
+    
+    right:-3%!important;
+    
+}
+.products-sider .swiper-button-prev{
+         left: -3% !important;
+    }
+
+
+
+}
+
+@media screen and (max-width:1200px)
+{
+    .lang-select {
+    padding: 0px 6px;
+    }
+    
+                .products-sider .swiper-button-prev {
+        left: 0% !important;
+    }
+    
+       .products-sider .swiper-button-next {
+        right: 0% !important;
+    }
+}
+
+@media screen and (max-width:1120px) {
+        .main_head_black{
+        font-size: 32px;
+        line-height: 40px;
+    }
+        .title_24 {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .blog_card {
+        display: grid;
+        gap: 15px;
+    }
+    
+    .banner_wrapper img
+    {
+      height: 250px;
+      object-fit: cover;
+    }
+    
+        .navbar .navbar-nav .nav-item .nav-link {
+        padding-left: 3px;
+        padding-right: 3px;
+    }
+}
+
+@media screen and (max-width:992px) {
+    .container {
+        max-width: calc(100% - 40px);
+    }
+    
+    .products-sider .swiper-navigation-container {
+        display: flex;
+        position: static;
+        transform: translate(0, 0);
+        margin: 0 auto;
+        margin-top:24px;
+    }
+}
+
+@media screen and (max-width:768px) {
+        .container {
+        max-width: calc(100% - 10px);
+    }
+    
+    .search-box_phone {
+  
+    top: 60px ;
+    right: 0px;
+    width: 100%;
+    border: none;
+    border-radius: 0px;
+    box-shadow: none;
+}
+
+.search-box_phone_btn
+{
+  display:block;  
+}
+    
+        .hero_banner_bg {
+        padding-top: 20px;
+    }
+    
+        .title_48 {
+        font-size: 26px;
+        line-height: 32px;
+    }
+    
+        .section_mt, .mt-100 {
+        margin-top: 30px;
+    }
+    
+    .advantage_item {
+    margin-bottom: 20px;
+    }
+    
+    .advantage_item img
+    {
+        width:120px;
+    }
+    
+    .home_pro_all hr
+    {
+        display:none;
+    }
+    
+        .main_head_black {
+        font-size: 28px;
+        line-height: 34px;
+    }
+    
+        .title_24 {
+        font-size: 18px;
+        line-height: 24px;
+    }
+    
+    .biotech_card {
+    /*flex-direction: column;*/
+    align-items: start;
+    gap:10px
+    }
+    
+    .sustainability img
+    {
+        height:400px;
+        object-fit: cover;
+    }
+    
+        .farming_form_bg {
+        padding: 30px 30px;
+    }
+    
+        .main_head {
+        font-size: 26px;
+        line-height: 34px;
+    }
+    
+        .farming_form .form-control {
+        /*margin-bottom: 15px;*/
+    }
+    
+        .footer {
+        padding: 15px 0px;
+    }
+    
+    .footer .ft_log
+    {
+        width:200px;
+    }
+    
+    .banner_wrapper img
+    {
+        height: 250px;
+        object-fit: cover;
+    }
+    
+    .banner_txt
+    {
+        width:100%;
+    }
+    
+        .ceo_wrapper {
+        gap: 30px;
+        flex-direction: column;
+    }
+    
+        .ceo_wrapper .ceo_box {
+         width: 100%; 
+    }
+    
+    .counter_wrapper {
+   
+    flex-direction: column;
+        gap: 25px;
+            margin-top: 20px;
+}
+
+.counter_box
+{
+    width:100%;
+}
+
+.ceo
+{
+   background-size: 100% 100%;
+}
+
+    .ceo_box img {
+        margin-bottom: 20px;
+    }
+    
+    .phil_boxes
+    {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+    
+    .phil_box {
+       max-height: max-content; 
+    max-width: 113px;
+}
+    
+    .phil_box .phil_name {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+    .milestone_head {
+        font-size: 48px;
+        line-height: 60px;
+    }
+    
+    .milestone
+    {
+        /*display: none;*/
+    }
+    
+    .milestone_wrapper {
+  
+    padding: 30px 0;
+}
+    
+    .milestone ul {
+    padding: 5px;
+  }
+
+  .milestone ul li {
+    min-width: 50px;
+  }
+
+  .milestone li span {
+    font-size: 12px;
+    padding: 0px 0px;
+  }
+  
+  .milestone li.current span:after {
+    width: 7px;
+    height: 7px;
+   
+}
+
+  .content-milestone {
+    padding: 0 0px;
+  }
+
+      .milestone_head {
+        font-size: 48px;
+        line-height: 60px;
+    }
+    
+    .milestone_head {
+    font-size: 58px;
+    line-height: 60px;
+}
+
+    .contact_title {
+        font-size: 50px;
+        line-height: 60px;
+    }
+    
+    .svg_down_arrow
+    {
+        height:130px;
+    }
+    
+    .contenc_map
+    {
+        height:550px;
+    }
+    
+        .key_benefits {
+        padding-bottom: 20px;
+    }
+    
+    .breadcrumb-line
+    {
+        display:none;
+    }
+    
+    .product_card_details img
+    {
+          /*padding: 30px 50px;*/
+    }
+    
+    .banner-slider img
+    {
+        width:70%;
+    }
+    
+        .banner-slider {
+        padding-bottom: 10px;
+    }
+    
+        .milestone li.current span, .milestone li.active span {
+        font-size: 14px;
+        line-height: 32px;
+    }
+    
+    .bolg_details .blogs-details_baners {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        text-align: center;
+    }
+
+.blogs-details_baner img
+{
+    height:300px;
+}
+    .farming_form_bg_logo {
+        width: 150px;
+    }
+    
+    .biotech_card_home
+    {
+       flex-direction: column;
+    }
+    
+    .breadcrumb-item+.breadcrumb-item::before
+    {
+       padding: 0 4px;
+    }
+    
+}
+
+@media screen and (max-width:575px) {}
